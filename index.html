@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Adjie Bahlewi — Graphic & Apparel Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0c0e12;
+      --surface: #141820;
+      --surface-2: #1c222d;
+      --text: #f3f5f8;
+      --muted: #9aa4b2;
+      --line: rgba(255, 255, 255, 0.09);
+      --accent: #f97316;
+      --accent-hover: #ea580c;
+      --accent-soft: rgba(249, 115, 22, 0.14);
+      --radius: 16px;
+      --max: 1160px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(12, 14, 18, 0.82);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.4px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 14px var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: 0.2s ease;
+      font-family: inherit;
+    }
+
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-ghost {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--line);
+    }
+
+    .btn-ghost:hover {
+      border-color: rgba(255, 255, 255, 0.22);
+      background: var(--surface-2);
+    }
+
+    .btn-sm { padding: 7px 13px; font-size: 0.82rem; border-radius: 8px; }
+
+    .hero {
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #fdba74;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      border: 1px solid rgba(249, 115, 22, 0.28);
+    }
+
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2rem, 4.4vw, 3.15rem);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .hero-sub {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 620px;
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 560px;
+    }
+
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .stat-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .stat-label { font-size: 0.78rem; color: var(--muted); }
+
+    .hero-card {
+      background: linear-gradient(160deg, var(--surface-2), var(--surface));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .hero-card h3 { font-size: 1rem; margin-bottom: 12px; }
+
+    .spec-list { list-style: none; display: grid; gap: 10px; font-size: 0.9rem; }
+
+    .spec-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .spec-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .spec-k { color: var(--muted); }
+    .spec-v { font-weight: 600; text-align: right; }
+
+    section { padding: 60px 0; border-bottom: 1px solid var(--line); }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .sec-tag {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1.1px;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+      line-height: 1.2;
+    }
+
+    .sec-desc { color: var(--muted); max-width: 540px; font-size: 0.94rem; }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .chip {
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--line);
+      cursor: pointer;
+      transition: 0.18s ease;
+    }
+
+    .chip:hover { color: var(--text); }
+    .chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .thumb {
+      aspect-ratio: 4 / 3;
+      background: var(--surface-2);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .thumb img { width: 100%; height: 100%; object-fit: cover; }
+
+    .cat-pill {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: rgba(12, 14, 18, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #fff;
+    }
+
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .card-title { font-weight: 700; font-size: 1.02rem; }
+    .card-meta { font-size: 0.8rem; color: var(--accent); font-weight: 600; }
+    .card-text { font-size: 0.88rem; color: var(--muted); flex: 1; }
+
+    .card-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      margin-top: 6px;
+      border-top: 1px solid var(--line);
+      gap: 8px;
+    }
+
+    .editor-panel {
+      display: none;
+      background: var(--surface);
+      border: 1px solid rgba(249, 115, 22, 0.35);
+      border-radius: var(--radius);
+      padding: 22px;
+      margin-bottom: 26px;
+    }
+
+    .editor-panel.open { display: block; }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+
+    .upload-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px;
+    }
+
+    .timeline { display: grid; gap: 16px; }
+
+    .t-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .t-top {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .t-role { font-weight: 700; font-size: 0.98rem; }
+    .t-date { font-size: 0.8rem; color: var(--accent); font-weight: 600; }
+    .t-org { font-size: 0.86rem; color: var(--muted); margin-bottom: 8px; }
+    .t-desc { font-size: 0.88rem; color: var(--muted); }
+
+    .skill-group {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    .skill-group h4 { font-size: 0.92rem; margin-bottom: 10px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .tag {
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      font-size: 0.82rem;
+      color: var(--text);
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    footer {
+      padding: 28px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.84);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 80;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      max-width: 780px;
+      width: 100%;
+      overflow: hidden;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+
+    .modal-img {
+      background: #07080a;
+      max-height: 440px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-img img { max-height: 440px; width: 100%; object-fit: contain; }
+    .modal-body { padding: 22px; }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .two-col, .grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 600px) {
+      .stats, .form-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>PORTOFOLIO ADJIE BAHLEWI</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#karya">Artwork</a>
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <div style="display:flex; gap:8px;">
+        <button class="btn btn-ghost btn-sm" id="toggleEditorBtn" type="button">+ Kelola Karya</button>
+        <a href="#kontak" class="btn btn-primary btn-sm">Hubungi Saya</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">Available for Full-Time, Freelance & Remote</div>
+          <h1>Adjie Bahlewi</h1>
+          <p class="hero-sub">
+            Graphic &amp; Apparel Designer yang berfokus pada <strong>Apparel Design</strong>,
+            <strong>Anime Style</strong>, <strong>Packaging Design</strong>, <strong>Flyer/Poster Design</strong>,
+            dan <strong>Ilustration</strong> dengan persiapan <em>file</em> siap cetak dan visual rapi.
+          </p>
+          <div class="hero-actions">
+            <a href="#karya" class="btn btn-primary">Lihat Artwork</a>
+            <a href="https://www.fiverr.com/s/WEAxPdd" target="_blank" rel="noopener" class="btn btn-ghost">Profil Fiverr</a>
+          </div>
+          <div class="stats">
+            <div class="stat-box">
+              <div class="stat-num">7+ Thn</div>
+              <div class="stat-label">Pengalaman Kreatif</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">5 Kategori</div>
+              <div class="stat-label">Apparel, Anime, Packaging, Poster, Ilustrasi</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">Banyuwangi</div>
+              <div class="stat-label">On-Site &amp; Remote Ready</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <h3>Ringkasan Teknis</h3>
+          <ul class="spec-list">
+            <li><span class="spec-k">Domisili</span><span class="spec-v">Kab. Banyuwangi, Jawa Timur</span></li>
+            <li><span class="spec-k">Fokus Artwork</span><span class="spec-v">Apparel, Anime, Packaging, Poster, Ilustrasi</span></li>
+            <li><span class="spec-k">Software</span><span class="spec-v">PS, AI, CorelDRAW, Affinity, Procreate</span></li>
+            <li><span class="spec-k">Pendidikan</span><span class="spec-v">SMKN Darul Ulum Muncar</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="karya">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag">Artwork</div>
+            <h2>Koleksi Karya Berdasarkan Kategori</h2>
+          </div>
+          <p class="sec-desc">
+            Klik <strong>+ Kelola Karya</strong> untuk memilih banyak gambar sekaligus atau memilih 1 folder penuh dari komputermu. Nama file otomatis menjadi judul.
+          </p>
+        </div>
+
+        <div class="editor-panel" id="editorPanel">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+            <div>
+              <h3 style="font-size:1rem;">Import Karya Cepat (Banyak File atau 1 Folder)</h3>
+              <p id="selectedSummary" style="font-size:0.82rem; color:var(--accent);">Belum ada file dipilih.</p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-ghost btn-sm" id="exportJsonBtn" type="button">Ekspor JSON</button>
+              <button class="btn btn-ghost btn-sm" id="clearAllBtn" type="button">Hapus Semua</button>
+            </div>
+          </div>
+
+          <form id="addWorkForm" class="form-grid">
+            <div class="field">
+              <label for="workCategory">Kategori (Sesuai Folder Artwork)</label>
+              <select id="workCategory">
+                <option value="Anime Style">Anime Style</option>
+                <option value="Apparel Design">Apparel Design</option>
+                <option value="Packaging Design">Packaging Design</option>
+                <option value="Flyer/Poster Design">Flyer/Poster Design</option>
+                <option value="Ilustration">Ilustration</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="workTools">Software Utama (Otomatis terisi bila dikosongkan)</label>
+              <input id="workTools" type="text" placeholder="Contoh: Adobe Photoshop & Illustrator" />
+            </div>
+
+            <div class="field full">
+              <label>Pilih Gambar dari Folder Lokal</label>
+              <div class="upload-actions">
+                <button class="btn btn-ghost btn-sm" id="pickFilesBtn" type="button">Pilih Banyak File (Ctrl+A)</button>
+                <button class="btn btn-ghost btn-sm" id="pickFolderBtn" type="button">Pilih 1 Folder Sekaligus</button>
+                <input id="workFileMulti" type="file" accept="image/*" multiple style="display:none;" />
+                <input id="workFileFolder" type="file" accept="image/*" webkitdirectory directory multiple style="display:none;" />
+              </div>
+            </div>
+
+            <div class="field full" style="flex-direction:row; justify-content:flex-end; gap:10px;">
+              <button class="btn btn-primary btn-sm" id="importBatchBtn" type="submit">Tampilkan Semua Karya</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="filter-row" id="filterRow">
+          <button class="chip active" data-filter="Semua" type="button">Semua</button>
+          <button class="chip" data-filter="Anime Style" type="button">Anime Style</button>
+          <button class="chip" data-filter="Apparel Design" type="button">Apparel Design</button>
+          <button class="chip" data-filter="Packaging Design" type="button">Packaging Design</button>
+          <button class="chip" data-filter="Flyer/Poster Design" type="button">Flyer/Poster Design</button>
+          <button class="chip" data-filter="Ilustration" type="button">Ilustration</button>
+        </div>
+
+        <div class="grid" id="portfolioGrid"></div>
+      </div>
+    </section>
+
+    <section id="pengalaman">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag">Jejak Karier</div>
+            <h2>Pengalaman Kerja</h2>
+          </div>
+          <p class="sec-desc">
+            Kombinasi pengalaman desain apparel/klien, studio kreatif, dan produksi media dengan tenggat waktu ketat.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="t-item">
+            <div class="t-top">
+              <div class="t-role">Freelance Graphic &amp; Apparel Designer</div>
+              <div class="t-date">Feb 2021 – Sekarang</div>
+            </div>
+            <div class="t-org">DK.730 Studio / Fiverr &amp; Klien Internasional</div>
+            <p class="t-desc">
+              Merancang grafis kaos, hoodie, dan streetwear; menyiapkan file siap cetak (print-ready),
+              mockup produk, dokumen Tech Pack garmen, serta ilustrasi vektor komersial.
+            </p>
+          </div>
+
+          <div class="t-item">
+            <div class="t-top">
+              <div class="t-role">Co-Founder &amp; Graphic Designer / Videografer</div>
+              <div class="t-date">Jan 2020 – Jan 2021</div>
+            </div>
+            <div class="t-org">Unggah-Ungguh Creative</div>
+            <p class="t-desc">
+              Menangani materi promosi, merchandise, branding klien, serta produksi konten visual dan video.
+            </p>
+          </div>
+
+          <div class="t-item">
+            <div class="t-top">
+              <div class="t-role">Video Editor &amp; Graphic Support</div>
+              <div class="t-date">Jun 2018 – Jan 2020</div>
+            </div>
+            <div class="t-org">Banyuwangi TV</div>
+            <p class="t-desc">
+              Menyunting video program berita dan acara dengan target harian serta mendukung pembuatan aset visual internal.
+            </p>
+          </div>
+
+          <div class="t-item">
+            <div class="t-top">
+              <div class="t-role">Television Editor</div>
+              <div class="t-date">Apr 2017 – Mei 2018</div>
+            </div>
+            <div class="t-org">Banyuwangi1TV</div>
+            <p class="t-desc">
+              Menyunting materi siaran televisi tepat waktu dengan menjaga kualitas dan konsistensi visual.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="keahlian">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag">Kompetensi</div>
+            <h2>Keahlian &amp; Software</h2>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <div class="skill-group">
+              <h4>Software Desain &amp; Editing</h4>
+              <div class="tags">
+                <span class="tag">Adobe Photoshop</span>
+                <span class="tag">Adobe Illustrator</span>
+                <span class="tag">CorelDRAW</span>
+                <span class="tag">Affinity</span>
+                <span class="tag">Procreate</span>
+                <span class="tag">Canva</span>
+                <span class="tag">Adobe Premiere Pro</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4>Alur Kerja Produksi &amp; Cetak</h4>
+              <div class="tags">
+                <span class="tag">Print-Ready Artwork</span>
+                <span class="tag">Apparel &amp; T-Shirt Design</span>
+                <span class="tag">Product Mockup</span>
+                <span class="tag">Garment Tech Pack</span>
+                <span class="tag">Vector Illustration</span>
+                <span class="tag">Typography</span>
+                <span class="tag">Visual Branding</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4>Penghargaan Kreatif</h4>
+            <ul class="spec-list" style="font-size:0.86rem;">
+              <li><span class="spec-k">2021</span><span class="spec-v">Juara 2 Video Kreatif Desa (Provinsi)</span></li>
+              <li><span class="spec-k">2020</span><span class="spec-v">Juara 2 Video Kreatif Desa (Kabupaten)</span></li>
+              <li><span class="spec-k">2019</span><span class="spec-v">Juara 1 Video Kreatif Desa (Provinsi)</span></li>
+              <li><span class="spec-k">2018</span><span class="spec-v">Juara 1 Video Kreatif Desa (Kabupaten)</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <div class="sec-tag">Kontak &amp; Tautan</div>
+            <h2 style="margin-bottom:6px;">Siap Berkolaborasi</h2>
+            <p style="color:var(--muted); font-size:0.92rem;">
+              Email: <strong>ajiebahlewi@gmail.com</strong> · WhatsApp: <strong>+62 878-2250-9041</strong> · Kab. Banyuwangi, Jawa Timur
+            </p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="mailto:ajiebahlewi@gmail.com" class="btn btn-primary">Kirim Email</a>
+            <a href="https://wa.me/6287822509041" target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp</a>
+            <a href="https://www.fiverr.com/s/WEAxPdd" target="_blank" rel="noopener" class="btn btn-ghost">Fiverr</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="yr"></span> Adjie Bahlewi — Graphic &amp; Apparel Designer.
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-img">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <div class="modal-head">
+          <div>
+            <div class="card-meta" id="modalMeta"></div>
+            <h3 id="modalTitle" style="font-size:1.25rem; margin-top:4px;"></h3>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="closeModalBtn" type="button">Tutup</button>
+        </div>
+        <p id="modalDesc" style="color:var(--muted); font-size:0.94rem;"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'adjie_portfolio_artwork_v2';
+    const DEFAULT_TOOLS_BY_CAT = {
+      'Anime Style': 'Adobe Photoshop & Procreate',
+      'Apparel Design': 'Adobe Photoshop & Illustrator',
+      'Packaging Design': 'Adobe Illustrator & CorelDRAW',
+      'Flyer/Poster Design': 'Adobe Photoshop & Illustrator',
+      'Ilustration': 'Adobe Illustrator & Photoshop'
+    };
+
+    const IMAGE_EXT_REGEX = /\.(jpg|jpeg|png|webp|gif|bmp|svg)$/i;
+
+    let works = [];
+    let stagedFiles = [];
+    let activeFilter = 'Semua';
+
+    function loadWorks() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (e) {}
+      return [];
+    }
+
+    function saveWorks() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(works));
+      } catch (e) {
+        alert('Penyimpanan browser penuh karena jumlah/ukuran file terlalu besar. Coba kompres gambar atau impor bertahap per folder.');
+      }
+    }
+
+    function fileNameToTitle(fileName) {
+      return String(fileName || 'Karya')
+        .replace(/\.[^/.]+$/, '')
+        .replace(/[_-]+/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim() || 'Karya Desain';
+    }
+
+    function detectCategoryFromPath(relPath, fallbackCat) {
+      const p = String(relPath || '').toLowerCase();
+      if (p.includes('anime')) return 'Anime Style';
+      if (p.includes('apparel')) return 'Apparel Design';
+      if (p.includes('packaging')) return 'Packaging Design';
+      if (p.includes('flyer') || p.includes('poster')) return 'Flyer/Poster Design';
+      if (p.includes('ilustration') || p.includes('illustration')) return 'Ilustration';
+      return fallbackCat;
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('portfolioGrid');
+      const filtered = activeFilter === 'Semua'
+        ? works
+        : works.filter(w => w.category === activeFilter);
+
+      if (!filtered.length) {
+        grid.innerHTML = `<p style="color:var(--muted); grid-column:1/-1;">Belum ada karya pada kategori ini. Klik <strong>+ Kelola Karya</strong> untuk memilih gambar atau folder.</p>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(w => `
+        <article class="card">
+          <div class="thumb" onclick="openModal('${w.id}')">
+            <span class="cat-pill">${escapeHtml(w.category)}</span>
+            <img src="${w.image}" alt="${escapeHtml(w.title)}" />
+          </div>
+          <div class="card-body">
+            <div class="card-meta">${escapeHtml(w.tools)}</div>
+            <h3 class="card-title">${escapeHtml(w.title)}</h3>
+            <p class="card-text">${escapeHtml(w.desc)}</p>
+            <div class="card-foot">
+              <button class="btn btn-ghost btn-sm" type="button" onclick="openModal('${w.id}')">Lihat Detail</button>
+              <button class="btn btn-ghost btn-sm" type="button" onclick="deleteWork('${w.id}')">Hapus</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, m => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+    }
+
+    function openModal(id) {
+      const item = works.find(w => w.id === id);
+      if (!item) return;
+      document.getElementById('modalImg').src = item.image;
+      document.getElementById('modalImg').alt = item.title;
+      document.getElementById('modalMeta').textContent = `${item.category} · ${item.tools}`;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalDesc').textContent = item.desc;
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function deleteWork(id) {
+      works = works.filter(w => w.id !== id);
+      saveWorks();
+      renderGrid();
+    }
+
+    function handlePickedFiles(fileList) {
+      const imgs = Array.from(fileList || []).filter(f =>
+        (f.type && f.type.startsWith('image/')) || IMAGE_EXT_REGEX.test(f.name)
+      );
+      stagedFiles = imgs;
+      const summary = document.getElementById('selectedSummary');
+      summary.textContent = imgs.length
+        ? `${imgs.length} file gambar siap ditampilkan.`
+        : 'Tidak ada file gambar valid yang terpilih.';
+    }
+
+    function readFileAsDataUrl(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    document.getElementById('closeModalBtn').addEventListener('click', () => {
+      document.getElementById('modalBackdrop').classList.remove('open');
+    });
+
+    document.getElementById('modalBackdrop').addEventListener('click', e => {
+      if (e.target.id === 'modalBackdrop') {
+        e.currentTarget.classList.remove('open');
+      }
+    });
+
+    document.getElementById('filterRow').addEventListener('click', e => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      activeFilter = btn.dataset.filter;
+      document.querySelectorAll('.chip').forEach(c => c.classList.toggle('active', c === btn));
+      renderGrid();
+    });
+
+    document.getElementById('toggleEditorBtn').addEventListener('click', () => {
+      document.getElementById('editorPanel').classList.toggle('open');
+    });
+
+    document.getElementById('pickFilesBtn').addEventListener('click', () => {
+      document.getElementById('workFileMulti').click();
+    });
+
+    document.getElementById('pickFolderBtn').addEventListener('click', () => {
+      document.getElementById('workFileFolder').click();
+    });
+
+    document.getElementById('workFileMulti').addEventListener('change', e => {
+      handlePickedFiles(e.target.files);
+    });
+
+    document.getElementById('workFileFolder').addEventListener('change', e => {
+      handlePickedFiles(e.target.files);
+    });
+
+    document.getElementById('addWorkForm').addEventListener('submit', async e => {
+      e.preventDefault();
+      if (!stagedFiles.length) return;
+
+      const btn = document.getElementById('importBatchBtn');
+      const fallbackCat = document.getElementById('workCategory').value;
+      const customTools = document.getElementById('workTools').value.trim();
+
+      btn.disabled = true;
+      btn.textContent = `Memproses ${stagedFiles.length} gambar...`;
+
+      try {
+        const created = [];
+        for (let i = 0; i < stagedFiles.length; i++) {
+          const f = stagedFiles[i];
+          const relPath = f.webkitRelativePath || f.name;
+          const cat = detectCategoryFromPath(relPath, fallbackCat);
+          const tools = customTools || DEFAULT_TOOLS_BY_CAT[cat] || 'Adobe Photoshop & Illustrator';
+          const title = fileNameToTitle(f.name);
+          const dataUrl = await readFileAsDataUrl(f);
+
+          created.push({
+            id: 'w_' + Date.now() + '_' + i + '_' + Math.random().toString(36).slice(2, 6),
+            title,
+            category: cat,
+            tools,
+            desc: `${cat} — ${title}.`,
+            image: dataUrl
+          });
+        }
+
+        works = [...created, ...works];
+        saveWorks();
+        renderGrid();
+
+        stagedFiles = [];
+        document.getElementById('workFileMulti').value = '';
+        document.getElementById('workFileFolder').value = '';
+        document.getElementById('selectedSummary').textContent = `${created.length} gambar berhasil ditambahkan.`;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Tampilkan Semua Karya';
+      }
+    });
+
+    document.getElementById('exportJsonBtn').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(works, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'portfolio-adjie-bahlewi.json';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById('clearAllBtn').addEventListener('click', () => {
+      works = [];
+      saveWorks();
+      renderGrid();
+    });
+
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    works = loadWorks();
+    renderGrid();
+  </script>
+</body>
+</html>
